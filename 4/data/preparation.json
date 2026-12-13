@@ -1,0 +1,10 @@
+{
+  "raw_rows": 541909,
+  "duplicate_rows": 5268,
+  "clean_rows": 520893,
+  "products_before_selection": 3899,
+  "products": 3077,
+  "days": 373,
+  "start": "2010-12-01",
+  "end": "2011-12-08"
+}

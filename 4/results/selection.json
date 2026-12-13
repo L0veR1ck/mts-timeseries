@@ -1,0 +1,7 @@
+{
+  "hidden_size": 128,
+  "epoch": 3,
+  "val_pinball": 2.027620046086758,
+  "input_size": 158,
+  "training_windows": 607589
+}
